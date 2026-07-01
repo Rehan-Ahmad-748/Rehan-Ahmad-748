@@ -31,7 +31,7 @@ Most of my work is project-driven. I learn by building.
 
 ## 🚀 Projects
 
-### 🤖 [Sign Language Recognition & 3D Avatar Translator]
+### 🤖 Sign Language Recognition & 3D Avatar Translator
 Contributed to a team project translating sign language to English using a scanning system, paired with a 3D avatar that signs back to deaf users. My role was on the data preparation and model training side.  
 `Python` `Machine Learning` `Computer Vision` `Data Training`
 
@@ -59,7 +59,7 @@ Tableau dashboards built from EM-DAT, World Bank, and NASA datasets to visualize
 ## 📬 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Rehan-Ahmad748)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rehan-Ahmad-748)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rehan_ahmad748)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rehanahmad7711@gmail.com)
 
 ---
